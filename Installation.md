@@ -1,5 +1,3 @@
-# Installation Steps
-
 > 💡 Note: this only needs to be done once. And may already have been done on your project  
 
 ## Steps
