@@ -19,7 +19,6 @@ This may change in the future. 🚀
 
 ## A note for Silverstripe staff
 > ⚠️ If you're a Silvertripe staff member and looking to add this to an existing project please check out the details on confluence for specific instructions
----
 
 
 
