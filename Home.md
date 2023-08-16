@@ -1,6 +1,7 @@
 # Bespoke Backend Standards
 
-Silverstripe backend standards for Bespoke squads, this package contains some tools and a predefined ruleset.
+Silverstripe Backend Standards for the Bespoke squads.  
+This package contains some tools and a predefined ruleset that we use in our Silverstripe Bespoke teams
 
 This package also utilizing the following third-party tools:
 * [PHP Parallel Lint](https://github.com/php-parallel-lint/PHP-Parallel-Lint)
