@@ -44,7 +44,7 @@ vendor/bin/bespoke-lint
 ```
 
 
-In must cases these will already be configured (See [installation](https://github.com/silverstripeltd/bespoke-standards/wiki/Installation) for an example) in the `composer.json` scripts area and can be run as per the table below.
+In most cases these will already be configured (See [installation](https://github.com/silverstripeltd/bespoke-standards/wiki/Installation) for an example) in the `composer.json` scripts area and can be run as per the table below.
 
 | type           | code sniff   | code fix   | code lint   |
 |--------------------|-----------------------|---------------------------|-------------------------|
