@@ -17,11 +17,10 @@ Currently, this is focusing on PHP with a Silverstripe framework in mind.
 This may change in the future. 🚀
 
 
-## Installation 🧞
-> ⚠️ If you are looking to add this to an existing project please head over to the [updating an existing project](./docs/updating-existing-projects/index.md) section
+## A note for Silverstripe staff
+> ⚠️ If you're a Silvertripe staff member and looking to add this to an existing project please check out the details on confluence for specific instructions
 ---
 
-💀 If you're creating a new project from skeleton consumption of this module will already be configured.
 
 
 ## Usage 🛸
@@ -31,26 +30,27 @@ These scripts are as follows:
 ##### Check if the code complies with the Silverstripe Bespoke Coding Standards.
 
 ```shell
-vendor/bin/app-cs
+vendor/bin/bespoke-cs
 ```
 
-##### Fix errors automatically, where possible. (using phpcbf under the hood)
+##### Fix errors automatically, where possible. (using `phpcbf` under the hood)
 ```shell
-vendor/bin/app-cs-fix
+vendor/bin/bespoke-cs-fix
 ```
 
 ##### Check the syntax of PHP files.
 
 ```shell
-vendor/bin/app-lint
+vendor/bin/bespoke-lint
 ```
 
 
-##### In must cases these will already be configured in the `composer.json` scripts area and can be run as per the table below.
+##### In must cases these will already be configured (See [installation](https://github.com/silverstripeltd/bespoke-standards/wiki/Installation) for an example) in the `composer.json` scripts area and can be run as per the table below.
 
-| commands           | `vendor/bin/app-cs`   | `vendor/bin/app-cs-fix`   | `vendor/bin/app-lint`   |
+| type           | code sniff   | code fix   | code lint   |
 |--------------------|-----------------------|---------------------------|-------------------------|
-| project equivalent | `composer run app-cs` | `composer run app-cs-fix` | `composer run app-lint` |
+| raw command           | `vendor/bin/bespoke-cs`   | `vendor/bin/bespoke-cs-fix`   | `vendor/bin/bespoke-lint`   |
+| composer equivalent | `composer run php-cs` | `composer run php-cs-fix`  | `composer run php-lint` |
 
 
 ## Overriding the ruleset here ⛔️
