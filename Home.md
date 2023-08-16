@@ -77,7 +77,7 @@ Consider when you're thinking about overriding something, why? Is it a new slevo
 Open an [issue](https://github.com/silverstripeltd/bespoke-standards/issues) to discuss or [PR](https://github.com/silverstripeltd/bespoke-standards/pulls) to fix it
 
 ## Maintainers 🤓
-- Silverstripers! 💖
+- Silverstripers! 💖 (That's you if you're reading this!)
 
 
 ## Updates and PR guidelines 💞
@@ -86,6 +86,5 @@ Open an [issue](https://github.com/silverstripeltd/bespoke-standards/issues) to 
 
 
 ## Links 🔗
-* [Updating an existing project to use this module](https://github.com/silverstripeltd/bespoke-standards/wiki/Updating-an-existing-project)
 * How to create a custom sniff – Coming soon
 * [License](./LICENSE)
