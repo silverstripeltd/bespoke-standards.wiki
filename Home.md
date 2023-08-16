@@ -7,8 +7,8 @@ This package also utilizing the following third-party tools:
 * [PHP Parallel Lint](https://github.com/php-parallel-lint/PHP-Parallel-Lint)
 * [Slevomat Coding Standard](https://github.com/slevomat/coding-standard)
 
-## What is the Goal of this module? 🥅
-Simply put, this module aims to centralise, maintain and handle all the details relating to coding standards for the Silverstripe Bespoke teams.
+## What is the Goal of this module? 🏆
+Simply put, this module aims to centralize, maintain and handle all the details relating to coding standards for the Silverstripe Bespoke teams.
 
 A fully implemented code base will have no specifics about coding standards present within it.
 
@@ -76,9 +76,6 @@ This can be done with creating a `phpcs.xml` in your project directory with the 
 Consider when you're thinking about overriding something, why? Is it a new slevomat sniff thats turned up? Should the Silverstripe Bespoke Coding Standards update and handle this?
 
 Open an [issue](https://github.com/silverstripeltd/bespoke-standards/issues) to discuss or [PR](https://github.com/silverstripeltd/bespoke-standards/pulls) to fix it
-
-## Custom Silverstripe sniffs ✨
-- `Silverstripe.Sniffs.Extension.DisallowOwnerPropertySniff`
 
 ## Maintainers 🤓
 - Silverstripers! 💖
