@@ -89,6 +89,6 @@ Open an [issue](https://github.com/silverstripeltd/bespoke-standards/issues) to 
 
 
 ## Links 🔗
-* [Updating an existing project to use this module](./docs/updating-existing-projects/index.md)
+* [Updating an existing project to use this module](https://github.com/silverstripeltd/bespoke-standards/wiki/Updating-an-existing-project)
 * How to create a custom sniff – Coming soon
 * [License](./LICENSE)
