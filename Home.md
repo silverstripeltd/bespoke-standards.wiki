@@ -5,7 +5,7 @@ This package also utilises the following third-party tools:
 * [PHP Parallel Lint](https://github.com/php-parallel-lint/PHP-Parallel-Lint)
 * [Slevomat Coding Standard](https://github.com/slevomat/coding-standard)
 
-## Goal 🏆
+# Goal 🏆
 
 **What is the Goal of this module?**
  
