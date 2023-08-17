@@ -6,7 +6,8 @@ This package also utilises the following third-party tools:
 * [Slevomat Coding Standard](https://github.com/slevomat/coding-standard)
 
 ## Goal 🏆
-### What is the Goal of this module?
+
+**What is the Goal of this module?**
  
 Simply put, this module aims to centralize, maintain and handle all the details relating to coding standards for the Silverstripe Bespoke teams.
 
