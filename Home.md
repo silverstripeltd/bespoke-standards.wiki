@@ -1,7 +1,7 @@
-Silverstripe Backend Standards for the Bespoke squads.  
+Silverstripe Backend Standards for the Bespoke Squads.  
 This package contains some tools and a predefined ruleset that we use in our Silverstripe Bespoke teams
 
-This package also utilizing the following third-party tools:
+This package also utilises the following third-party tools:
 * [PHP Parallel Lint](https://github.com/php-parallel-lint/PHP-Parallel-Lint)
 * [Slevomat Coding Standard](https://github.com/slevomat/coding-standard)
 
@@ -27,12 +27,12 @@ These scripts are as follows:
 ##### Check if the code complies with the Silverstripe Bespoke Coding Standards.
 
 ```shell
-vendor/bin/bespoke-cs
+vendor/bin/bespoke-phpcs
 ```
 
 ##### Fix errors automatically, where possible. (using `phpcbf` under the hood)
 ```shell
-vendor/bin/bespoke-cs-fix
+vendor/bin/bespoke-phpcbf
 ```
 
 ##### Check the syntax of PHP files.
@@ -42,18 +42,18 @@ vendor/bin/bespoke-lint
 ```
 
 
-In most cases these will already be configured (See [installation](https://github.com/silverstripeltd/bespoke-standards/wiki/Installation) for an example) in the `composer.json` scripts area and can be run as per the table below.
+In most cases, these will already be configured (See [installation](https://github.com/silverstripeltd/bespoke-standards/wiki/Installation) for an example) in the `composer.json` scripts area and can be run as per the table below.
 
 | type           | code sniff   | code fix   | code lint   |
 |--------------------|-----------------------|---------------------------|-------------------------|
-| raw command           | `vendor/bin/bespoke-cs`   | `vendor/bin/bespoke-cs-fix`   | `vendor/bin/bespoke-lint`   |
-| composer equivalent | `composer run php-cs` | `composer run php-cs-fix`  | `composer run php-lint` |
+| raw command           | `vendor/bin/bespoke-phpcs`   | `vendor/bin/bespoke-phpcbf`   | `vendor/bin/bespoke-lint`   |
+| composer equivalent | `composer run phpcs` | `composer run phpcbf`  | `composer run php-lint` |
 
 
 ## Overriding the ruleset here ⛔️
 We strongly advise against doing this, but there may be situations where you will need to.
 
-This can be done with creating a `phpcs.xml` in your project directory with the following structure
+This can be done by creating a `phpcs.xml` in your project directory with the following structure
 ```xml
 <?xml version="1.0"?>
 <ruleset name="{project-name}-coding-standards">
@@ -70,7 +70,7 @@ This can be done with creating a `phpcs.xml` in your project directory with the 
 </ruleset>
 ```
 
-Consider when you're thinking about overriding something, why? Is it a new slevomat sniff thats turned up? Should the Silverstripe Bespoke Coding Standards update and handle this?
+Consider when you're thinking about overriding something, why? Is it a new slevomat sniff that's turned up? Should the Silverstripe Bespoke Coding Standards update and handle this?
 
 Open an [issue](https://github.com/silverstripeltd/bespoke-standards/issues) to discuss or [PR](https://github.com/silverstripeltd/bespoke-standards/pulls) to fix it
 
