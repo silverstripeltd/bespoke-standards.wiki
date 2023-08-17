@@ -1,4 +1,4 @@
 
 # Links 🔗
-* How to create a custom sniff – Coming soon
+* How to create a [custom sniff](https://github.com/silverstripeltd/bespoke-standards/wiki/Custom-Sniff)
 * [License](./LICENSE)
