@@ -81,8 +81,3 @@ Open an [issue](https://github.com/silverstripeltd/bespoke-standards/issues) to 
 # Updates and PR guidelines 💞
 * Anyone is welcome to contribute to the package and open Pull Request.
 * Pull requests will only be approved by a Principal Dev/Tech Leads
-
-
-# Links 🔗
-* How to create a custom sniff – Coming soon
-* [License](./LICENSE)
