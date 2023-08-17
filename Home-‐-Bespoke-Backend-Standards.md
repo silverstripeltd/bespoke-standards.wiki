@@ -1,5 +1,3 @@
-# Bespoke Backend Standards
-
 Silverstripe Backend Standards for the Bespoke squads.  
 This package contains some tools and a predefined ruleset that we use in our Silverstripe Bespoke teams
 
@@ -7,7 +5,7 @@ This package also utilizing the following third-party tools:
 * [PHP Parallel Lint](https://github.com/php-parallel-lint/PHP-Parallel-Lint)
 * [Slevomat Coding Standard](https://github.com/slevomat/coding-standard)
 
-## What is the Goal of this module? 🏆
+# What is the Goal of this module? 🏆
 Simply put, this module aims to centralize, maintain and handle all the details relating to coding standards for the Silverstripe Bespoke teams.
 
 A fully implemented code base will have no specifics about coding standards present within it.
@@ -17,12 +15,12 @@ Currently, this is focusing on PHP with a Silverstripe framework in mind.
 This may change in the future. 🚀
 
 
-## A note for Silverstripe staff
+# A note for Silverstripe staff
 > ⚠️ If you're a Silvertripe staff member and looking to add this to an existing project please check out the details on confluence for specific instructions
 
 
 
-## Usage 🛸
+# Usage 🛸
 
 These scripts are as follows:
 
@@ -76,15 +74,15 @@ Consider when you're thinking about overriding something, why? Is it a new slevo
 
 Open an [issue](https://github.com/silverstripeltd/bespoke-standards/issues) to discuss or [PR](https://github.com/silverstripeltd/bespoke-standards/pulls) to fix it
 
-## Maintainers 🤓
+# Maintainers 🤓
 - Silverstripers! 💖 (That's you if you're reading this!)
 
 
-## Updates and PR guidelines 💞
+# Updates and PR guidelines 💞
 * Anyone is welcome to contribute to the package and open Pull Request.
 * Pull requests will only be approved by a Principal Dev/Tech Leads
 
 
-## Links 🔗
+# Links 🔗
 * How to create a custom sniff – Coming soon
 * [License](./LICENSE)
