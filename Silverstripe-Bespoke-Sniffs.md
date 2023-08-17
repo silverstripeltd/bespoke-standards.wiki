@@ -8,4 +8,4 @@ Custom Silverstripe Bespoke Standard Sniffs
 
 ***
 
-## Your sniff here?
+> Your sniff here?
