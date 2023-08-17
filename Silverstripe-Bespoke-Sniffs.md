@@ -1,4 +1,4 @@
-## Custom Silverstripe Bespoke Standard Sniffs
+Custom Silverstripe Bespoke Standard Sniffs
 
 ## `Silverstripe.Sniffs.Extension.DisallowOwnerPropertySniff`
 **Group:** `Extension`
