@@ -23,9 +23,9 @@ Your final file may look something like the one below
           "yarn lint",
           "yarn prettier:check"
       ],
-      "php-lint": "bespoke-lint",
-      "php-cs": "bespoke-cs",
-      "phpcbf": "bespoke-cs-fix",
+      "php-lint": "bespoke-phplint",
+      "php-cs": "bespoke-phpcs",
+      "phpcbf": "bespoke-phpcbf",
       "php-cs-fix": "@phpcbf",
   }
 }
