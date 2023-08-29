@@ -6,9 +6,10 @@
 composer require --dev silverstripeltd/bespoke-standards
 ```
 
-2. ensure `slevomat/coding-standard` is removed from your projects dependencies.
+2. ensure `slevomat/coding-standard` and `php-parallel-lint/php-parallel-lint` are removed from your projects dependencies.
 ```shell
 composer remove --dev slevomat/coding-standard
+composer remove --dev php-parallel-lint/php-parallel-lint
 ```
 
 3. Update the associated scripts in the `composer.json`'s `script` section to use the new commands  
@@ -19,13 +20,13 @@ Your final file may look something like the one below
   "scripts": {
       "silverstripe-standards": [
           "@php-lint",
-          "@php-cs",
+          "@phpcs",
           "yarn lint",
           "yarn prettier:check"
       ],
       "php-lint": "bespoke-phplint",
-      "php-cs": "bespoke-phpcs",
+      "phpcs": "bespoke-phpcs",
       "phpcbf": "bespoke-phpcbf",
-      "php-cs-fix": "@phpcbf",
+      "phpcs-fix": "@phpcbf",
   }
 }
