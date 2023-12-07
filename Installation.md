@@ -22,7 +22,7 @@ Your final file may look something like the one below
           "@php-lint",
           "@phpcs",
           "yarn lint",
-          "yarn prettier:check"
+          "yarn prettier:check" // if you have prettier etc
       ],
       "php-lint": "bespoke-phplint",
       "phpcs": "bespoke-phpcs",
@@ -30,3 +30,8 @@ Your final file may look something like the one below
       "phpcs-fix": "@phpcbf",
   }
 }
+```
+
+4. Remove your root level `phpcs.xml` if it exists and start using the Silverstripe Bespoke Standards 🎉 
+
+If there are standards you wish to keep, or its too large of a change in one go read the [Overriding rulesets](https://github.com/silverstripeltd/bespoke-standards/wiki/Overriding-rulesets) page to learn about more.
