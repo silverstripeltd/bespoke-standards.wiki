@@ -17,9 +17,13 @@ Currently, this is focusing on PHP with a Silverstripe framework in mind.
 
 This may change in the future. 🚀
 
+
+# Installation
+You'll find more detailed instructions on the [installation](https://github.com/silverstripeltd/bespoke-standards/wiki/Installation) page
 > **A note for Silverstripe staff**
 >
-> ⚠️ If you're a Silverstripe staff member and looking to add this to an existing project please check out the details on confluence for specific instructions
+> ⚠️ If you're a Silverstripe staff member and looking to add this to an existing project please check out the details on confluence for specific instructions for our projects
+
 
 # Usage 🛸
 
