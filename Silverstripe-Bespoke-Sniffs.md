@@ -8,4 +8,12 @@ Custom Silverstripe Bespoke Standard Sniffs
 
 ***
 
+## `Silverstripe.Sniffs.Property.TypehintPrivateStaticSniff`
+**Group:** `Extension`
+
+**Disallow:** This sniff aims to prevent 
+**Recommend:** It specifies that you must 
+
+***
+
 > Your sniff here?
